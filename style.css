@@ -1,0 +1,86 @@
+body {
+    text-align: center;
+    font-family: Arial;
+    background: #ffe6f2;
+}
+
+.titulo {
+    margin-top: 40px;
+    position: relative;
+    z-index: 5;
+}
+
+.heart-wrapper {
+    display: flex;
+    justify-content: center;
+    margin-top: 50px;
+}
+
+.heart-container {
+    position: relative;
+    width: 220px;
+    height: 220px;
+    z-index: 1;
+}
+
+.heart {
+    position: absolute;
+    width: 200px;
+    height: 180px;
+    background-color: var(--heartColor, #ff4d88);
+    transform: rotate(-45deg);
+    border-radius: 50px 50px 0 0;
+    top: 20px;
+    left: 10px;
+}
+
+.heart:before,
+.heart:after {
+    content: "";
+    position: absolute;
+    width: 200px;
+    height: 180px;
+    background-color: var(--heartColor, #ff4d88);
+    border-radius: 50%;
+}
+
+.heart:before {
+    top: -100px;
+    left: 0;
+}
+
+.heart:after {
+    left: 100px;
+    top: 0;
+}
+
+.name {
+    position: absolute;
+    top: 40%;
+    width: 100%;
+    text-align: center;
+    font-size: 28px;   /* ← MÁS GRANDE */
+    font-weight: bold;
+    z-index: 10;
+    white-space: nowrap;
+    overflow: visible;
+}
+.botones {
+    margin-top: 30px;
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+}
+
+button {
+    padding: 10px 15px;
+    border: none;
+    background: #ff80aa;
+    color: white;
+    border-radius: 10px;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #ff5599;
+}
